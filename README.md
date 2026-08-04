@@ -12,7 +12,7 @@ Written in C, using [raylib](https://www.raylib.com) for the GUI.
 
 [simulation](https://github.com/user-attachments/assets/144321cd-6bb6-4a60-8efa-0b9354e6fc11)
 
-![First look on YT](https://youtu.be/vMgydCYH9T4)
+[First look on YT](https://youtu.be/vMgydCYH9T4)
 
 ## Main workflow
 
