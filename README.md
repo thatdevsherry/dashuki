@@ -6,8 +6,6 @@ Successor to [suzui-rs](https://github.com/thatdevsherry/suzui-rs).
 
 Written in C, using [raylib](https://www.raylib.com) for the GUI.
 
-**Note:** Still a WIP, but is already running live in my car in place of suzui-rs.
-
 ![screenshot](https://github.com/user-attachments/assets/2f2ca919-b0fd-408b-820c-c74d5f3543d9)
 
 [simulation](https://github.com/user-attachments/assets/144321cd-6bb6-4a60-8efa-0b9354e6fc11)
